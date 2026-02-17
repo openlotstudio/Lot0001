@@ -1,0 +1,15 @@
+﻿.env
+.env.local
+.env.*.local
+*.log
+logs/
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.suo
+*.user
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
